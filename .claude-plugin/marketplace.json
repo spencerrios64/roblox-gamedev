@@ -1,0 +1,54 @@
+{
+  "name": "roblox-gamedev",
+  "owner": {
+    "name": "local"
+  },
+  "metadata": {
+    "description": "Roblox Studio agent skills, derived from awesome-gamedev-agent-skills (Apache-2.0)."
+  },
+  "plugins": [
+    {
+      "name": "roblox",
+      "source": "./",
+      "description": "Roblox router plus Luau, networking, DataStores, UI, characters, physics, economy, Studio workflow, and genre/design skills.",
+      "strict": false,
+      "skills": [
+        "./router",
+        "./skills/ai-behavior-trees-utility-ai",
+        "./skills/audio-design",
+        "./skills/camera-systems",
+        "./skills/card-game",
+        "./skills/create-game-assets",
+        "./skills/dialogue-systems",
+        "./skills/fps-shooter",
+        "./skills/game-ai",
+        "./skills/game-docs",
+        "./skills/game-feel",
+        "./skills/game-jam",
+        "./skills/game-ui-ux",
+        "./skills/input-systems",
+        "./skills/level-design",
+        "./skills/performance-optimization",
+        "./skills/physics-tuning",
+        "./skills/platformer",
+        "./skills/procedural-gen",
+        "./skills/prototype-fast",
+        "./skills/puzzle",
+        "./skills/roblox-characters",
+        "./skills/roblox-datastores",
+        "./skills/roblox-luau",
+        "./skills/roblox-networking",
+        "./skills/roblox-physics",
+        "./skills/roblox-simulator-economy",
+        "./skills/roblox-studio-workflow",
+        "./skills/roblox-ui",
+        "./skills/roguelike",
+        "./skills/rpg",
+        "./skills/save-systems",
+        "./skills/survival-crafting",
+        "./skills/tower-defense",
+        "./skills/visual-novel"
+      ]
+    }
+  ]
+}
