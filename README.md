@@ -10,7 +10,7 @@ Derived from [awesome-gamedev-agent-skills](https://github.com/gamedev-skills/aw
 ## Install (Claude Code)
 
 ```
-claude plugin marketplace add <owner>/roblox-gamedev
+claude plugin marketplace add spencerrios64/roblox-gamedev
 claude plugin install roblox@roblox-gamedev
 ```
 
